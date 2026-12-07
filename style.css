@@ -1,0 +1,187 @@
+/* General styling */
+body {
+    background-color: #eceff4;
+}
+
+/* Header */
+.header-card {
+    background-color: #18487b;
+    width: 66%;
+    padding: 45px 30px;
+    margin-inline: auto;
+    margin-block: 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.header-card h1 {
+    color: white;
+}
+
+.header-card p {
+    color: lightblue;
+}
+
+.nav-button {
+    background-color: #2a5685;
+    color: white;
+    display: inline-block;
+    padding: 10px;
+    margin: 10px 3px;
+    border: #4b7098 solid 1px;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+/* General Section Styling */
+.section-card {
+    background-color: white;
+    width: 66%;
+    padding: 30px;
+    margin-inline: auto;
+    margin-block: 30px;
+    border-radius: 18px;
+}
+
+.section-divider {
+    background-color: #dceeff;
+    border: none;
+    height: 1px;
+}
+
+/* About Me Section */
+.section-card h2 {
+    color: #083c73;
+}
+
+.profile-picture {
+    float: left;
+    width: 200px;
+    margin-top: 20px;
+    border: #e8f4ff solid 5px;
+    border-radius: 50%;
+}
+
+.job-title {
+    color: #0A66AF;
+}
+
+.section-card .image-caption {
+    float: left;
+    width: 700px;
+    margin-top: 60px;
+    margin-left: 30px;
+}
+
+.section-card .github-button {
+    background-color: #0b65ad;
+    color: white;
+    float: left;
+    padding: 15px;
+    margin-left: 30px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.clear {
+    clear: both;
+}
+
+/* Skills Section */
+.skill-card {
+    background-color: #fafdff;
+    width: 20%;
+    display: inline-block;
+    padding: 15px;
+    margin-inline: 5px;
+    border: #dbeafe solid 1px;
+    border-radius: 18px;
+}
+
+.section-card .skills-intro {
+    margin-block: 30px;
+}
+
+.skill-card h3 {
+    color: #0b65ad;
+}
+
+/* Experience Section */
+.experience-card {
+    background-color: #f6f8fa;
+    padding: 20px;
+    margin-block: 25px;
+    border: #e3e9f1 solid 1px;
+    border-left: #0b65ad solid 5px;
+    border-radius: 18px;
+}
+
+.icon-frame {
+    background-color: white;
+    width: 90px;
+    display: inline-block;
+    border: #dbeafe solid 1px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.icon-frame img {
+    width: 70px;
+    margin-block: 10px;
+}
+
+.experience-card .experience-info {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.experience-info h3 {
+    color: black;
+}
+
+.experience-info h4 {
+    color: #0d62ab;
+}
+
+/* Contact Section */
+.contact-card {
+    background-color: #18487B;
+    color: white;
+    width: 66%;
+    margin-inline: auto;
+    margin-block: 30px;
+    padding: 10px 30px 20px;
+    border-radius: 18px;
+}
+
+.contact-card .section-divider {
+    background-color: #4C7298;
+}
+
+.contact-button {
+    background-color: #2a5685;
+    color: white;
+    display: inline-block;
+    padding: 10px;
+    margin-block: 10px;
+    margin-inline: 3px;
+    border: #4b7098 solid 1px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/* Footer */
+.footer-card {
+    background-color: #071A35;
+    color: white;
+    width: 66%;
+    padding: 30px;
+    margin-inline: auto;
+    margin-block: 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.footer-copyright {
+    color: #7DCBFF;
+}
